@@ -83,21 +83,21 @@ Designs are evaluated against the **AWS Well-Architected Framework**, using its 
 
 Security is treated as an architectural requirement rather than a layer added after deployment.
 
-```text
-Identity
-   ↓
-Network
-   ↓
-Compute
-   ↓
-Application
-   ↓
-Data
-   ↓
-Monitoring
-   ↓
-Governance
-```
+                                  ```text
+                                  Identity
+                                     ↓
+                                  Network
+                                     ↓
+                                  Compute
+                                     ↓
+                                  Application
+                                     ↓
+                                  Data
+                                     ↓
+                                  Monitoring
+                                     ↓
+                                  Governance
+                                  ```
 
 Key areas include:
 
